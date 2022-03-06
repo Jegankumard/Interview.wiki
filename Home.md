@@ -1,5 +1,5 @@
-# BASICS
-- [Linux file system structure](https://github.com/DeekshithSN/Unix_and_shell/wiki/linux-file-system-structure)
+# BASICS - DEEKSHITH
+- [Linux file system structure](https://github.com/DeekshithSN/Unix_and_shell/wiki/linux-file-system-structure) 
 - [man](https://github.com/DeekshithSN/Unix_and_shell/wiki/man)
 - [ls](https://github.com/DeekshithSN/Unix_and_shell/wiki/ls)
 - [who, whoami](https://github.com/DeekshithSN/Unix_and_shell/wiki/who)
