@@ -28,6 +28,3 @@
 - [wget](https://github.com/DeekshithSN/Unix_and_shell/wiki/wget)
 - [curl](https://github.com/DeekshithSN/Unix_and_shell/wiki/curl)
 - [ping](https://github.com/DeekshithSN/Unix_and_shell/wiki/ping)
-- [cron](https://github.com/DeekshithSN/Unix_and_shell/wiki/cron)
-- [tar](https://github.com/DeekshithSN/Unix_and_shell/wiki/tar)
-- [basename](https://github.com/DeekshithSN/Unix_and_shell/wiki/basename)
